@@ -1,0 +1,3 @@
+configuration.Library=libsqc
+repo=Q
+uses=Compiler, VM
